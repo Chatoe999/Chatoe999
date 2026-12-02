@@ -33,8 +33,6 @@ kali · arch · docker · python · go · bash
 
 | repo | описание |
 |---|---|
-| [Chess.com-analysation](https://github.com/Chatoe999/Chess.com-analysation) | Анализ шахматных партий с Chess.com: обзор хода + дерево вариантов после эндшпиля. Python. |
-| [Chess-analisation-mobile](https://github.com/Chatoe999/Chess-analisation-mobile) | Мобильная версия анализатора шахматных партий. HTML. |
 | [nebula](https://github.com/Chatoe999/nebula) | Product analytics landing page — vanilla HTML, CSS and JS. |
 | [sonder](https://github.com/Chatoe999/sonder) | Editorial landing page for a notes app — vanilla HTML, CSS and JS. |
 
